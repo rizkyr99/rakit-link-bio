@@ -1,0 +1,9 @@
+services:
+  rakit-link-bio:
+    build: .
+    container_name: rakit-link-bio
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    env_file:
+      - .env.local
