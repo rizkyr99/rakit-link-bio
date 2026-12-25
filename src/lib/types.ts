@@ -49,6 +49,10 @@ export type BusinessConfig = {
   category: string;
   tagline: string;
   logoUrl?: string;
+  /** Optional editorial cover banner image (e.g. "/covers/kopi-senja.jpg"). */
+  coverUrl?: string;
+  /** Optional short editorial highlights (e.g. ["Wi-Fi Kencang", "Biji Arabika Gayo"]). */
+  highlights?: string[];
   initials?: string;
   theme: {
     preset: ThemePreset;

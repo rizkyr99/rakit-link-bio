@@ -5,6 +5,8 @@ export const karyaBarber: BusinessConfig = {
   name: 'Karya Barbershop',
   category: 'Grooming & Haircut',
   tagline: 'Potongan rapi, konsultasi gaya rambut, tanpa buru-buru. Booking slot dulu biar tidak antre.',
+  coverUrl: '/covers/karya-barber.jpg',
+  highlights: ['By Appointment', 'Hot Towel Included', 'Free Hair Wash'],
   initials: 'KB',
   theme: {
     preset: 'emerald',

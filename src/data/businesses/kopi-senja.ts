@@ -5,6 +5,8 @@ export const kopiSenja: BusinessConfig = {
   name: 'Kedai Kopi Senja',
   category: 'Kedai Kopi & Roti',
   tagline: 'Kopi susu gula aren, seduhan manual, dan teman kerja yang tenang di pusat kota.',
+  coverUrl: '/covers/kopi-senja.jpg',
+  highlights: ['Arabika Gayo', 'Wi-Fi Kencang', 'Parkir Luas'],
   initials: 'KS',
   theme: {
     preset: 'espresso',
